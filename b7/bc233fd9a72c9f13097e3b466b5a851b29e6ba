@@ -1,0 +1,33 @@
+whetstone-compiler/src/main/java/com/deliveryhero/whetstone/compiler/handlers/BindingsModuleHandler.kt
+  s_c554e2369a3ae6::t_12313da2f44098 76,90,101-102,104-105
+  s_c554e2369a3ae6::t_a2a1bcfe20ee77 17-21,23
+whetstone-compiler/src/main/java/com/deliveryhero/whetstone/compiler/handlers/AppComponentHandler.kt
+  s_c554e2369a3ae6::t_3418dbf0fc71d1 60-61,66,68,71-75,77,83
+  s_c554e2369a3ae6::t_83e4d430f1bf9d 41,45-46
+  s_c554e2369a3ae6::t_1941744e7443fd 16,23
+  s_c554e2369a3ae6::t_3bfafc4be0afca 59,87-115
+  s_c554e2369a3ae6::t_3867babb3561af 19-20
+  s_c554e2369a3ae6::t_60be27b4297066 24
+whetstone-compiler/src/main/resources/META-INF/services/com.google.devtools.ksp.processing.SymbolProcessorProvider
+  s_c554e2369a3ae6::t_923e13423e8fba 1
+whetstone-compiler/src/main/java/com/deliveryhero/whetstone/compiler/handlers/ModuleInfoProviders.kt
+  s_c554e2369a3ae6::t_7cfaf258854c9f 11
+whetstone-compiler/src/main/java/com/deliveryhero/whetstone/compiler/WhetstoneSymbolProcessor.kt
+  s_c554e2369a3ae6::t_40b1c485719b21 1-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "b7bc233fd9a72c9f13097e3b466b5a851b29e6ba",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}
