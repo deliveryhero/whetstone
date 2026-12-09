@@ -6,12 +6,6 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Dry run (test build and token without publishing to Maven Central)"
-        type: boolean
-        default: true
 
 jobs:
   publish-release:
@@ -58,10 +52,16 @@ jobs:
             echo "is_release=true" >> $GITHUB_OUTPUT
             echo "Publishing release version: $VERSION_NAME"
           else
-            # For main branch or manual dispatch, validate format
+            # For main branch, validate it IS a SNAPSHOT
+            if [[ "$VERSION_NAME" != *SNAPSHOT* ]]; then
+              echo "Error: Main branch must have SNAPSHOT version, found: $VERSION_NAME"
+              echo "Skipping publish for non-snapshot version on main branch."
+              exit 0
+            fi
+
             echo "version=$VERSION_NAME" >> $GITHUB_OUTPUT
             echo "is_release=false" >> $GITHUB_OUTPUT
-            echo "Processing version: $VERSION_NAME (event: ${{ github.event_name }})"
+            echo "Publishing snapshot version: $VERSION_NAME"
           fi
 
       - name: Run tests
@@ -75,12 +75,6 @@ jobs:
           ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_PASSWORD }}
           ORG_GRADLE_PROJECT_signingInMemoryKey: ${{ secrets.SIGNING_KEY }}
         run: |
-            if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ github.event.inputs.dry_run }}" == "true" ]]; then
-              echo "Dry run enabled: Skipping Maven Central publish step."
-              echo "Artifact build, tests, and token authentication validated successfully."
-              exit 0
-            fi
-
             echo "Publishing version: ${{ steps.version.outputs.version }}"
             echo "Github username: ${GITHUB_ACTOR}"
             cat gradle.properties >> whetstone-gradle-plugin/gradle.properties
