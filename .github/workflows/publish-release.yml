@@ -38,7 +38,7 @@ jobs:
       - name: Validate version
         id: version
         run: |
-          VERSION_NAME=$(grep "^VERSION_NAME=" gradle.properties | cut -d"\=" -f2)
+          VERSION_NAME=$(grep "^VERSION_NAME=" gradle.properties | cut -d'=' -f2)
 
           if [[ "${{ github.event_name }}" == "release" ]]; then
             # For releases, validate it's not a SNAPSHOT
