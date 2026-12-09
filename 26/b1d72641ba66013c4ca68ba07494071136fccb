@@ -1,0 +1,19 @@
+Gemfile
+  s_5fc4b92e0d607b::t_53875ec9c2e5b7 5-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "26b1d72641ba66013c4ca68ba07494071136fccb",
+  "prompts": {},
+  "sessions": {
+    "s_5fc4b92e0d607b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5911be93-6fb0-4f9b-a64f-79727609fc79",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "herogen-agent <herogen.agent_svc@deliveryhero.com>"
+    }
+  }
+}
