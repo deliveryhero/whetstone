@@ -47,7 +47,7 @@ When you create a GitHub release:
 1. **Version Validation**: Reads `VERSION_NAME` from gradle.properties and validates format (X.Y.Z, no SNAPSHOT)
 2. **Testing**: Runs `./gradlew build` to ensure all tests pass
 3. **Publishing**: Publishes artifacts to Maven Central with automatic promotion
-4. **Next Version**: Automatically commits `X.Y.(Z+1)-SNAPSHOT` to main branch
+4. **Next Version PR**: Automatically opens a Pull Request on `main` bumping `gradle.properties` to `X.Y.(Z+1)-SNAPSHOT` via `gh pr create`.
 
 ## Required repo configuration
 
@@ -55,7 +55,7 @@ Publishing to Maven Central relies strictly on the repository secrets for Sonaty
 - `SONATYPE_NEXUS_ACTOR_USERNAME` & `SONATYPE_NEXUS_ACTOR_PASSWORD`
 - `SIGNING_KEY`, `SIGNING_KEY_ID`, & `SIGNING_PASSWORD`
 
-No external GitHub App or custom personal access token is required. The workflow runs using standard GitHub Actions credentials. If the automated post-release commit to `main` cannot push directly due to branch protection rules, the workflow logs a warning and you can open a PR bumping `VERSION_NAME` in `gradle.properties` to `X.Y.(Z+1)-SNAPSHOT`.
+No external GitHub App or custom personal access token is required. The workflow runs using standard GitHub Actions credentials. Following artifact publication, the workflow pushes branch `chore/bump-to-X.Y.(Z+1)-SNAPSHOT` and uses `gh pr create` with `github.token` to open the post-release development version PR automatically.
 
 ## Version Scheme
 
