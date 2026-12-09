@@ -1,0 +1,19 @@
+gradle/libs.versions.toml
+  s_4c8e3bea5ffa75::t_fda184e7f38587 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a53f0e8a4b5ca1c106a37c89ce43efe7795d374c",
+  "prompts": {},
+  "sessions": {
+    "s_4c8e3bea5ffa75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ae328bc2-81f8-4232-a063-702fa5106edf",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "herogen-agent <herogen.agent_svc@deliveryhero.com>"
+    }
+  }
+}
