@@ -1,0 +1,73 @@
+whetstone/src/main/java/com/deliveryhero/whetstone/app/ContributesAppInjector.kt
+  s_c554e2369a3ae6::t_7dabbb8696a823 40-41,43-47
+  s_c554e2369a3ae6::t_00690116364f17 18,23,32,36-38,50
+whetstone/src/main/java/com/deliveryhero/whetstone/SingleIn.kt
+  s_c554e2369a3ae6::t_6b26551e462fcd 7-9
+whetstone/src/main/java/com/deliveryhero/whetstone/viewmodel/ViewModelComponent.kt
+  s_c554e2369a3ae6::t_df0651772bb009 6-8,10,13,15,17,22,24
+whetstone/src/main/java/com/deliveryhero/whetstone/activity/ActivityModule.kt
+  s_c554e2369a3ae6::t_bb6e8d36f138c8 4-6,8,12
+whetstone/src/main/java/com/deliveryhero/whetstone/app/ApplicationComponent.kt
+  s_c554e2369a3ae6::t_a761bf0794ba7a 7-8,12,25
+whetstone/src/main/java/com/deliveryhero/whetstone/view/ViewModule.kt
+  s_c554e2369a3ae6::t_8a9d62e5dbf758 4-6,8,12
+whetstone/src/main/java/com/deliveryhero/whetstone/service/ServiceModule.kt
+  s_c554e2369a3ae6::t_19c3a74b32d14e 4-6,8,12
+whetstone/src/main/java/com/deliveryhero/whetstone/viewmodel/ViewModelModule.kt
+  s_c554e2369a3ae6::t_71e910ecd622cf 4-7,9,13-14
+whetstone/src/main/java/com/deliveryhero/whetstone/ForScope.kt
+  s_c554e2369a3ae6::t_ece546be85bb18 3-4
+whetstone/src/main/java/com/deliveryhero/whetstone/fragment/FragmentModule.kt
+  s_c554e2369a3ae6::t_a77cbda967c464 4-7,9,13-14
+whetstone/src/main/java/com/deliveryhero/whetstone/app/ApplicationModule.kt
+  s_c554e2369a3ae6::t_83153c56d363eb 10-14,17,25
+whetstone/src/main/java/com/deliveryhero/whetstone/Whetstone.kt
+  s_c554e2369a3ae6::t_77b293800800ee 85
+  s_c554e2369a3ae6::t_c4f03ad10efa36 122
+  s_c554e2369a3ae6::t_e83e6760c002c9 23
+  s_c554e2369a3ae6::t_88e36c6ecff76e 173
+  s_c554e2369a3ae6::t_4d111cc79d8ecc 159
+whetstone/src/main/java/com/deliveryhero/whetstone/activity/ActivityComponent.kt
+  s_c554e2369a3ae6::t_7e2944cdc13554 7-9,12,14,22,24
+whetstone/src/main/java/com/deliveryhero/whetstone/injector/MembersInjectorMap.kt
+  s_c554e2369a3ae6::t_b11e678af3df58 3-4,6
+whetstone/src/main/java/com/deliveryhero/whetstone/fragment/MultibindingFragmentFactory.kt
+  s_c554e2369a3ae6::t_48446fd13ae194 6,22
+whetstone/src/main/java/com/deliveryhero/whetstone/service/ServiceComponent.kt
+  s_c554e2369a3ae6::t_981466e954c301 6-8,11,13,20,22
+whetstone/src/main/java/com/deliveryhero/whetstone/viewmodel/MultibindingViewModelFactory.kt
+  s_c554e2369a3ae6::t_5cdfa5cd682c1a 8,22
+whetstone/src/main/java/com/deliveryhero/whetstone/fragment/FragmentComponent.kt
+  s_c554e2369a3ae6::t_71582a1ef3f7a9 5-6,8,11,13,15,20
+whetstone/src/main/java/com/deliveryhero/whetstone/injector/ContributesInjector.kt
+  s_c554e2369a3ae6::t_04b8885144efb5 3
+  s_c554e2369a3ae6::t_5f99d5edff9bb5 20,25
+whetstone/src/main/java/com/deliveryhero/whetstone/view/ViewComponent.kt
+  s_c554e2369a3ae6::t_dfd2e746cef4c5 6-8,11,13,20,22
+whetstone/src/main/java/com/deliveryhero/whetstone/activity/ContributesActivityInjector.kt
+  s_c554e2369a3ae6::t_2498febd6bf165 18,23
+whetstone/src/main/java/com/deliveryhero/whetstone/fragment/ContributesFragment.kt
+  s_c554e2369a3ae6::t_ebdf2e892b46e0 19,24
+whetstone/src/main/java/com/deliveryhero/whetstone/service/ContributesServiceInjector.kt
+  s_c554e2369a3ae6::t_206173ce4d6b0b 18,23
+whetstone/src/main/java/com/deliveryhero/whetstone/view/ContributesViewInjector.kt
+  s_c554e2369a3ae6::t_a76ecba71cc02d 18,23
+whetstone/src/main/java/com/deliveryhero/whetstone/viewmodel/ContributesViewModel.kt
+  s_c554e2369a3ae6::t_9eb9d2be269ffe 19,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "0a805942620d02123a1a7c24eb2f816244377855",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}

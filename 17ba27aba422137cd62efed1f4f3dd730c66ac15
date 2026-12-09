@@ -1,0 +1,19 @@
+sample/src/main/java/com/deliveryhero/whetstone/sample/MainApplication.kt
+  s_c554e2369a3ae6::t_d55f4fd00708e9 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "17ba27aba422137cd62efed1f4f3dd730c66ac15",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}

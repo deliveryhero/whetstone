@@ -1,0 +1,14 @@
+.github/workflows/publish-release.yml
+  h_07f2c510f4bbe3 9-14,61,64,78-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bcb5d2586a066b06dc8b6af039bcc2ac5b6060d2",
+  "prompts": {},
+  "humans": {
+    "h_07f2c510f4bbe3": {
+      "author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}

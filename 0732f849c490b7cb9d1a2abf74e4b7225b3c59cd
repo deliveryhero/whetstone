@@ -1,0 +1,37 @@
+whetstone/src/test/java/com/deliveryhero/whetstone/codegen/CodegenTest.kt
+  s_c554e2369a3ae6::t_21fe342e9ce268 114
+whetstone-worker/src/test/java/com/deliveryhero/whetstone/worker/CodegenTest.kt
+  s_c554e2369a3ae6::t_4d37d486dccabb 3,5,17-28,30-39,41-43,45-50
+  s_c554e2369a3ae6::t_2e59502404640e 6
+  s_c554e2369a3ae6::t_06c3238f7e78c2 40
+whetstone/src/test/java/com/deliveryhero/whetstone/codegen/TestUtil.kt
+  s_c554e2369a3ae6::t_7272309284bd3f 16
+  s_c554e2369a3ae6::t_58d9f71ad51631 124
+  s_c554e2369a3ae6::t_44d0b9afbc936d 33
+  s_c554e2369a3ae6::t_78278e71f0e150 50
+  s_c554e2369a3ae6::t_307c879e6c8dfe 53
+  s_c554e2369a3ae6::t_89a4a31116c34b 114-123,125
+  s_c554e2369a3ae6::t_8387baece5b0c0 8,14-15,17-24,29-32,39-42,48-49,51-52,54-60,70,76,86,92,107,112
+  s_c554e2369a3ae6::t_fc213af1a4457d 34
+  s_c554e2369a3ae6::t_631bde5cf0f524 47
+whetstone-worker/api/whetstone-worker.api
+  s_c554e2369a3ae6::t_94260931863eff 9-10,13-24,27-29,52-54,59-62,66-77
+whetstone/api/whetstone.api
+  s_c554e2369a3ae6::t_7277a5cbdc6d3d 36-38,43-46,62-64,71,75-79,85-91,95-96,100-105,165-167,172-175,184-185,188-189,192-204,235-237,242-245,264-266,271-274,286-287,290-291,294-306,321-323,328-331,335-390
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "0732f849c490b7cb9d1a2abf74e4b7225b3c59cd",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+gradle/libs.versions.toml
+  s_c554e2369a3ae6::t_8cefef79cf5b91 32
+  s_c554e2369a3ae6::t_64cbf56a382163 12-13,16
+  s_c554e2369a3ae6::t_a4b89022739542 55-57
+  s_c554e2369a3ae6::t_30ac6f2b87b74b 68-69
+  s_c554e2369a3ae6::t_6d4174a6018e2b 15
+build.gradle.kts
+  s_c554e2369a3ae6::t_3d4361b5c453a2 7
+whetstone-gradle-plugin/build.gradle.kts
+  s_c554e2369a3ae6::t_211c1fac0549c0 33,35,39-40
+  s_c554e2369a3ae6::t_020872ddd55098 57,67
+whetstone-worker/build.gradle.kts
+  s_c554e2369a3ae6::t_0cbd2f647f24ba 5,18,22-23
+  s_c554e2369a3ae6::t_72a68d07536e7d 9-13
+whetstone/build.gradle.kts
+  s_c554e2369a3ae6::t_4c5e54f8acf13e 5,17-18
+  s_c554e2369a3ae6::t_ad31a13bd087b5 9-13
+  s_c554e2369a3ae6::t_b60bdac1dd10d2 31-33
+whetstone-compiler/build.gradle.kts
+  s_c554e2369a3ae6::t_f9b0c2266e594e 9,15
+  s_c554e2369a3ae6::t_d9786a2eb8de9e 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "4b4a51cad394728425aeaf1bc5e46db51972937a",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}
