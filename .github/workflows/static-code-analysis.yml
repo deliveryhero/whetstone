@@ -102,13 +102,7 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.1'
-
-      - name: Install Ruby dependencies
-        run: |
-          echo "source 'https://rubygems.org'" > Gemfile
-          echo "gem 'danger'" >> Gemfile
-          echo "gem 'nokogiri'" >> Gemfile
-          bundle install
+          bundler-cache: true
 
       - name: Download Detekt Report
         uses: actions/download-artifact@v4

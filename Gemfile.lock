@@ -82,4 +82,4 @@ DEPENDENCIES
   rexml (>= 3.4.2)
 
 BUNDLED WITH
-  4.1.0
+   2.6.9
