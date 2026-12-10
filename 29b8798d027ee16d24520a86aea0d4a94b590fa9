@@ -1,0 +1,44 @@
+RELEASING.md
+  s_f9ee8e7bf567d6::t_213ebbe0d97994 54-56
+  s_f9ee8e7bf567d6::t_eb880dec578e3e 50,58
+.github/workflows/publish-release.yml
+  s_f9ee8e7bf567d6::t_d08b873ead560b 13-15,90,92-93,103,105,110,113,115-119,122-130,132
+  s_f9ee8e7bf567d6::t_e589b153f415b1 35
+  s_f9ee8e7bf567d6::t_5f710590deec21 24
+  s_f9ee8e7bf567d6::t_2efc52b9325338 55-61,64
+.github/workflows/api-check.yml
+  s_f9ee8e7bf567d6::t_f912117bbcb30a 11,13,18
+.github/workflows/run-tests.yml
+  s_aca639dbc8bdc0::t_b340967da8304d 10,12,16-17
+.github/workflows/static-code-analysis.yml
+  s_f9ee8e7bf567d6::t_8cf798d50768a2 18,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29b8798d027ee16d24520a86aea0d4a94b590fa9",
+  "prompts": {},
+  "humans": {
+    "h_07f2c510f4bbe3": {
+      "author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  },
+  "sessions": {
+    "s_aca639dbc8bdc0": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "18d9c373-7fa9-4df8-a3e5-8a684d0ffd46",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    },
+    "s_f9ee8e7bf567d6": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "68e8163c-0aab-42c7-8c1a-0e1eb77469bd",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}

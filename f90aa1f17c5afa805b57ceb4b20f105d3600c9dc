@@ -1,0 +1,33 @@
+Gemfile
+  s_5fc4b92e0d607b::t_53875ec9c2e5b7 5-8
+Gemfile.lock
+  s_f9ee8e7bf567d6::t_821c6f22e44b44 4-6,29-30,33,35-36,40-42,47-53,60-61,63-65,70,72,78,80-82
+  s_f9ee8e7bf567d6::t_6a314b7ea32a7d 85
+.github/workflows/static-code-analysis.yml
+  s_f9ee8e7bf567d6::t_73ed55e88e37ad 105
+  s_f9ee8e7bf567d6::t_cad6869ffba86d 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f90aa1f17c5afa805b57ceb4b20f105d3600c9dc",
+  "prompts": {},
+  "sessions": {
+    "s_5fc4b92e0d607b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5911be93-6fb0-4f9b-a64f-79727609fc79",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "herogen-agent <herogen.agent_svc@deliveryhero.com>"
+    },
+    "s_f9ee8e7bf567d6": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "68e8163c-0aab-42c7-8c1a-0e1eb77469bd",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}

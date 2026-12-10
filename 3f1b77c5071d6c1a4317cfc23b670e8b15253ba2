@@ -1,0 +1,21 @@
+.github/workflows/static-code-analysis.yml
+  s_f9ee8e7bf567d6::t_73ed55e88e37ad 105
+Gemfile.lock
+  s_f9ee8e7bf567d6::t_6a314b7ea32a7d 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3f1b77c5071d6c1a4317cfc23b670e8b15253ba2",
+  "prompts": {},
+  "sessions": {
+    "s_f9ee8e7bf567d6": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "68e8163c-0aab-42c7-8c1a-0e1eb77469bd",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}

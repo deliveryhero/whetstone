@@ -1,0 +1,19 @@
+Gemfile.lock
+  s_f9ee8e7bf567d6::t_821c6f22e44b44 4-6,29-30,33,35-36,40-42,47-53,60-61,63-65,70,72,78,80-82,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82c2d88124457d6714d5ce3761d65d72f75821c3",
+  "prompts": {},
+  "sessions": {
+    "s_f9ee8e7bf567d6": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "68e8163c-0aab-42c7-8c1a-0e1eb77469bd",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}

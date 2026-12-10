@@ -1,0 +1,26 @@
+whetstone-worker/src/main/java/com/deliveryhero/whetstone/worker/WorkerComponent.kt
+  s_c554e2369a3ae6::t_f3ba5462e365db 9-11,13,16,18,20,25,28-29
+whetstone-worker/src/main/java/com/deliveryhero/whetstone/worker/WorkerModule.kt
+  s_c554e2369a3ae6::t_06868f411e118c 4-7,9,13-14
+whetstone-worker/src/main/java/com/deliveryhero/whetstone/worker/MultibindingWorkerFactory.kt
+  s_c554e2369a3ae6::t_d6f5af065d5fb3 25
+  s_c554e2369a3ae6::t_88ba66d38c7b4e 9
+whetstone-worker/src/main/java/com/deliveryhero/whetstone/worker/ContributesWorker.kt
+  s_c554e2369a3ae6::t_72ecb6f441f05f 19,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "25156ed25502305a473ce304cd44af530b4237e9",
+  "prompts": {},
+  "sessions": {
+    "s_c554e2369a3ae6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ffc0cb3-5749-4131-b501-2f3170628e7c",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Damilola Akapo <fdamilola@gmail.com>"
+    }
+  }
+}

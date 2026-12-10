@@ -1,0 +1,21 @@
+.github/workflows/publish-release.yml
+  s_f9ee8e7bf567d6::t_d08b873ead560b 13-15,90,92-93,103,105,110,113,115-119,122-130,132
+RELEASING.md
+  s_f9ee8e7bf567d6::t_eb880dec578e3e 50,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "73400e6a44c2bde362891b057efec13c42a8a8da",
+  "prompts": {},
+  "sessions": {
+    "s_f9ee8e7bf567d6": {
+      "agent_id": {
+        "tool": "gemini",
+        "id": "68e8163c-0aab-42c7-8c1a-0e1eb77469bd",
+        "model": "gemini-3.8-flash"
+      },
+      "human_author": "Damilola Akapo <damilola.akapo@deliveryhero.com>"
+    }
+  }
+}
