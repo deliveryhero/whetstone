@@ -1,0 +1,19 @@
+gradle.properties
+  s_3847f4856072c0::t_196cb5f84546f4 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7942d1c4f193ceaf197716a6641619479ead3d3e",
+  "prompts": {},
+  "sessions": {
+    "s_3847f4856072c0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3f6c6c24-a5af-4b30-8af4-97ea37bbb338",
+        "model": "unknown"
+      },
+      "human_author": "herogen-agent <herogen.agent_svc@deliveryhero.com>"
+    }
+  }
+}
