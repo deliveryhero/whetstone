@@ -47,26 +47,15 @@ When you create a GitHub release:
 1. **Version Validation**: Reads `VERSION_NAME` from gradle.properties and validates format (X.Y.Z, no SNAPSHOT)
 2. **Testing**: Runs `./gradlew build` to ensure all tests pass
 3. **Publishing**: Publishes artifacts to Maven Central with automatic promotion
-4. **Next Version**: Automatically commits `X.Y.(Z+1)-SNAPSHOT` to main branch
+4. **Next Version PR**: Automatically opens a Pull Request on `main` bumping `gradle.properties` to `X.Y.(Z+1)-SNAPSHOT` via `gh pr create`.
 
 ## Required repo configuration
 
-The post-release SNAPSHOT bump pushes a commit directly to the protected `main` branch.
-That push uses a GitHub App installation token minted at job start via
-`actions/create-github-app-token` (app ID `3401012` — Delivery Hero Mobile Infra) and
-depends on:
+Publishing to Maven Central relies strictly on the repository secrets for Sonatype and GPG signing:
+- `SONATYPE_NEXUS_ACTOR_USERNAME` & `SONATYPE_NEXUS_ACTOR_PASSWORD`
+- `SIGNING_KEY`, `SIGNING_KEY_ID`, & `SIGNING_PASSWORD`
 
-- `GH_APP_ID` repo variable and `GH_APP_PRIVATE_KEY` repo secret being configured in
-  Repository Settings and available to `.github/workflows/publish-release.yml`.
-- The GitHub App being installed on the repository with `Contents: write` permission and
-  included in the `main` branch-protection bypass list
-  ("Allow specified actors to bypass required pull requests" — search for the App name,
-  e.g., `Delivery Hero Mobile Infra`). Without this the push
-  is rejected with `GH006: Protected branch update failed`.
-
-If a fork needs to run this workflow, install the GitHub App (or a substitute) on the
-fork, configure the `GH_APP_ID` variable and `GH_APP_PRIVATE_KEY` secret, and add the
-App to the fork's branch-protection bypass list.
+No external GitHub App or custom personal access token is required. The workflow runs using standard GitHub Actions credentials. Following artifact publication, the workflow pushes branch `chore/bump-to-X.Y.(Z+1)-SNAPSHOT` and uses `gh pr create` with `github.token` to open the post-release development version PR automatically.
 
 ## Version Scheme
 

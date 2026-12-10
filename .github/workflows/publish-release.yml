@@ -10,24 +10,18 @@ on:
 jobs:
   publish-release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
 
     steps:
-      - name: Mint GitHub App Token
-        id: app-token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
-        with:
-          app-id: ${{ vars.GH_APP_ID }}
-          private-key: ${{ secrets.GH_APP_PRIVATE_KEY }}
-          permission-contents: 'write'
-
       - name: Checkout code
         uses: actions/checkout@v4
         with:
-          token: ${{ steps.app-token.outputs.token }}
           fetch-depth: 0
 
       - name: Set JDK version
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: zulu
           java-version: 17
@@ -93,8 +87,10 @@ jobs:
               echo "Verify snapshot metadata: https://central.sonatype.com/repository/maven-snapshots/com/deliveryhero/whetstone/whetstone/maven-metadata.xml"
             fi
 
-      - name: Bump to next SNAPSHOT version
+      - name: Open PR for next SNAPSHOT version
         if: github.event_name == 'release' && steps.version.outputs.is_release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           VERSION=${{ steps.version.outputs.version }}
 
@@ -104,23 +100,33 @@ jobs:
           # Increment patch version for next development cycle
           NEXT_PATCH=$((PATCH + 1))
           NEXT_VERSION="${MAJOR}.${MINOR}.${NEXT_PATCH}-SNAPSHOT"
+          BRANCH_NAME="chore/bump-to-${NEXT_VERSION}"
 
-          echo "Bumping version to: $NEXT_VERSION"
+          echo "Preparing next development version: $NEXT_VERSION on $BRANCH_NAME"
+
+          git config user.name "Delivery-Hero-Tech"
+          git config user.email "pd-mobile-bot@deliveryhero.com"
+
+          # Checkout a clean branch from latest main
+          git checkout main
+          git pull --ff-only origin main
+          git checkout -b "$BRANCH_NAME"
 
           # Update gradle.properties
           sed -i.bak "s/^VERSION_NAME=.*/VERSION_NAME=$NEXT_VERSION/" gradle.properties
           rm gradle.properties.bak
 
-          git config user.name "Delivery-Hero-Tech"
-          git config user.email "pd-mobile-bot@deliveryhero.com"
-
-          # Checkout main branch (release events check out tags, leaving us in detached HEAD)
-          git checkout main
-          git pull --ff-only origin main
-
-          # Commit and push
+          # Commit and push the branch
           git add gradle.properties
           git commit -m "Prepare next development version ${NEXT_VERSION}"
-          git push origin main
+          git push origin "$BRANCH_NAME" --force
 
-          echo "Committed and pushed next development version: $NEXT_VERSION"
+          # Open the Pull Request via gh CLI
+          gh pr create \
+            --base main \
+            --head "$BRANCH_NAME" \
+            --title "Prepare next development version ${NEXT_VERSION}" \
+            --body "Automated SNAPSHOT version bump following the release of version \`${VERSION}\`." \
+            --label "release" || echo "PR may already exist."
+
+          echo "Created PR for next development version: $NEXT_VERSION"
